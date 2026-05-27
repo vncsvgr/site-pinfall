@@ -28,6 +28,7 @@ export default function Navbar() {
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Sobre', path: '/sobre' },
+    { name: 'Portfólio', path: '/portfolio' },
     { name: 'Serviços', path: '/servicos' },
     { name: 'Contato', path: '/contato' },
   ];

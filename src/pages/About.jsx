@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion';
-import { 
-  History, Eye, Heart, Target, ChevronRight, 
-  Terminal, Globe, ShieldCheck, Database, Cpu, 
-  Layers, MessageSquare, Zap 
+import {
+  History, Eye, Heart, Target, ChevronRight,
+  Terminal, Globe, ShieldCheck, Database, Cpu,
+  Layers, MessageSquare, Zap
 } from 'lucide-react';
 
 const fadeInUp = {
@@ -66,17 +66,17 @@ export default function About() {
       <div className="absolute bottom-[20%] left-[-10%] w-[50%] h-[50%] blur-light-2 rounded-full opacity-15 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-8">
-        
+
         {/* Header */}
         <div className="max-w-3xl mb-20">
           <h1 className="text-xs font-bold text-brandPrimary tracking-widest uppercase mb-3">
             Quem Somos
           </h1>
           <p className="text-4xl md:text-5xl font-black text-brandText tracking-tight mb-6 leading-tight">
-            Combinamos <span className="text-transparent bg-clip-text bg-gradient-to-r from-brandPrimary to-brandSecondary">tecnologia de ponta</span> com design de alta sofisticação.
+            Combinamos <span className="text-transparent bg-clip-text bg-gradient-to-r from-brandPrimary to-brandSecondary">tecnologia</span> com design de alta sofisticação.
           </p>
           <p className="text-brandTextMuted text-base md:text-lg leading-relaxed">
-            A **Pinfall** nasceu do desejo de preencher a lacuna entre código robusto e estética premium. Desenvolvemos ecossistemas digitais que não apenas funcionam de forma impecável, mas também encantam à primeira vista, gerando valor real e autoridade inquestionável para nossos parceiros comerciais.
+            A Pinfall Tech nasceu do desejo de preencher a lacuna entre código robusto e estética premium. Desenvolvemos ecossistemas digitais que não apenas funcionam de forma impecável, mas também encantam à primeira vista, gerando valor real e autoridade inquestionável para nossos parceiros comerciais.
           </p>
         </div>
 
@@ -90,7 +90,7 @@ export default function About() {
               <h2 className="text-xl font-bold text-brandText">Nossa Trajetória</h2>
             </div>
             <p className="text-brandTextMuted text-sm md:text-base leading-relaxed">
-              Fundada por desenvolvedores e designers obstinados por performance, a Pinfall cresceu rapidamente no mercado ao adotar uma filosofia simples: **entregar o melhor software possível.** 
+              Fundada por desenvolvedores e designers obstinados por performance, a Pinfall cresceu rapidamente no mercado ao adotar uma filosofia simples: entregar o melhor software possível.
             </p>
             <p className="text-brandTextMuted text-sm md:text-base leading-relaxed">
               Trabalhamos lado a lado com startups de tecnologia, e-commerces em ascensão, grandes corporações e profissionais liberais exigentes. Nosso portfólio reflete a seriedade e o carinho com que tratamos cada projeto, cuidando desde a análise do público-alvo até a otimização de velocidade extrema e estratégias avançadas de SEO.
@@ -103,24 +103,24 @@ export default function About() {
             <div className="glass-card p-8 rounded-3xl border-brandBorder/80 flex flex-col gap-6 relative shadow-2xl overflow-hidden">
               <div className="absolute top-0 right-0 w-32 h-32 bg-brandPrimary/10 blur-2xl -z-10 rounded-full" />
               <div className="absolute bottom-0 left-0 w-32 h-32 bg-brandSecondary/10 blur-2xl -z-10 rounded-full" />
-              
+
               <h3 className="text-lg font-bold text-brandText">Por que nos destacamos?</h3>
               <ul className="flex flex-col gap-4 text-sm text-brandTextMuted">
                 <li className="flex items-start gap-3">
                   <ChevronRight className="w-5 h-5 text-brandPrimary shrink-0" />
-                  <span>**Foco em Conversão:** Layouts testados e refinados para maximizar vendas e orçamentos.</span>
+                  <span>Foco em Conversão: Layouts testados e refinados para maximizar vendas e orçamentos.</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <ChevronRight className="w-5 h-5 text-brandSecondary shrink-0" />
-                  <span>**Código Limpo:** Facilidade para escalar o projeto no futuro com arquitetura modular.</span>
+                  <span>Código Limpo: Facilidade para escalar o projeto no futuro com arquitetura modular.</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <ChevronRight className="w-5 h-5 text-brandPrimary shrink-0" />
-                  <span>**Otimização Sem Compromisso:** Pontuações excelentes em métricas Core Web Vitals do Google.</span>
+                  <span>Otimização Sem Compromisso: Pontuações excelentes em métricas Core Web Vitals do Google.</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <ChevronRight className="w-5 h-5 text-brandSecondary shrink-0" />
-                  <span>**Sistemas Integrados:** Automação total conectando ERPs, CRMs e inteligência de atendimento.</span>
+                  <span>Sistemas Integrados: Automação total conectando ERPs, CRMs e inteligência de atendimento.</span>
                 </li>
               </ul>
             </div>
@@ -129,7 +129,7 @@ export default function About() {
 
         {/* Section 2: Mission, Vision, Values */}
         <section className="mb-32">
-          <motion.div 
+          <motion.div
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
@@ -183,7 +183,7 @@ export default function About() {
             </p>
           </div>
 
-          <motion.div 
+          <motion.div
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"

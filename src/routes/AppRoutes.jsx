@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 
 import Home from '../pages/Home';
 import About from '../pages/About';
+import Portfolio from '../pages/Portfolio';
 import Services from '../pages/Services';
 import Contact from '../pages/Contact';
 
@@ -40,6 +41,14 @@ export default function AppRoutes() {
           element={
             <PageTransition>
               <About />
+            </PageTransition>
+          } 
+        />
+        <Route 
+          path="/portfolio" 
+          element={
+            <PageTransition>
+              <Portfolio />
             </PageTransition>
           } 
         />

@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { 
-  Globe, Cpu, Sparkles, Search, Link2, 
-  MessageSquare, Lightbulb, Check, ArrowRight 
+import {
+  Globe, Cpu, Sparkles, Search, Link2,
+  MessageSquare, Lightbulb, Check, ArrowRight
 } from 'lucide-react';
 
 const fadeInUp = {
@@ -43,7 +43,7 @@ export default function Services() {
     {
       id: 'sistemas',
       icon: <Cpu className="w-8 h-8 text-brandSecondary" />,
-      title: 'Sistemas Web & ERPs',
+      title: 'Sistemas & ERPs',
       description: 'Desenvolvemos painéis de controle, dashboards interativos, ERPs completos e CRMs robustos moldados de acordo com as regras específicas do seu modelo de negócios.',
       benefits: [
         'Arquitetura em nuvem escalável e ultra segura',
@@ -133,7 +133,7 @@ export default function Services() {
       <div className="absolute bottom-[10%] right-[-10%] w-[50%] h-[50%] blur-light-2 rounded-full opacity-20 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-8">
-        
+
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-24">
           <h1 className="text-xs font-bold text-brandPrimary tracking-widest uppercase mb-3">
@@ -163,7 +163,7 @@ export default function Services() {
             >
               {/* Internal abstract glowing dot decoration */}
               <div className="absolute top-0 right-0 w-48 h-48 bg-gradient-to-bl from-brandPrimary/5 to-brandSecondary/5 blur-3xl pointer-events-none rounded-full" />
-              
+
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start relative z-10">
                 {/* Header Icon + Summary (4 cols) */}
                 <div className="lg:col-span-4 flex flex-col gap-4">

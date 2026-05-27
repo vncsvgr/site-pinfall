@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { 
-  Mail, Phone, MapPin, Send, CheckCircle2, 
-  AlertCircle, MessageSquare, Building2, User 
+import {
+  Mail, Phone, MapPin, Send, CheckCircle2,
+  AlertCircle, MessageSquare, Building2, User
 } from 'lucide-react';
 
 export default function Contact() {
@@ -33,7 +33,7 @@ export default function Contact() {
 
   const servicesOptions = [
     'Desenvolvimento de Sites',
-    'Sistemas Web & ERPs',
+    'Sistemas & ERPs',
     'Landing Pages de Alta Conversão',
     'SEO & Otimização de Performance',
     'Integrações robustas',
@@ -77,7 +77,7 @@ export default function Contact() {
     if (!validateForm()) return;
 
     setIsSubmitting(true);
-    
+
     // Simulate API request
     setTimeout(() => {
       setIsSubmitting(false);
@@ -98,24 +98,17 @@ export default function Contact() {
     {
       icon: <Mail className="w-6 h-6 text-brandPrimary" />,
       title: 'E-mail Comercial',
-      value: 'contato@pinfall.com.br',
+      value: 'pinfalltech@gmail.com',
       link: 'mailto:contato@pinfall.com.br',
       actionLabel: 'Enviar e-mail'
     },
     {
       icon: <Phone className="w-6 h-6 text-brandSecondary" />,
       title: 'WhatsApp Oficial',
-      value: '(11) 99999-9999',
-      link: 'https://wa.me/5511999999999?text=Olá! Gostaria de conversar sobre um projeto com a Pinfall.',
+      value: '(14) 99189-5012',
+      link: 'https://wa.me/5514991895012?text=Olá! Gostaria de conversar sobre um projeto com a Pinfall.',
       actionLabel: 'Iniciar conversa'
     },
-    {
-      icon: <MapPin className="w-6 h-6 text-brandPrimary" />,
-      title: 'Nosso Escritório',
-      value: 'Av. Paulista, 1000 - São Paulo, SP',
-      link: '#',
-      actionLabel: 'Ver no Google Maps'
-    }
   ];
 
   return (
@@ -125,7 +118,7 @@ export default function Contact() {
       <div className="absolute bottom-[10%] right-[-10%] w-[50%] h-[50%] blur-light-2 rounded-full opacity-20 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-8">
-        
+
         {/* Header */}
         <div className="max-w-3xl mb-16">
           <h1 className="text-xs font-bold text-brandPrimary tracking-widest uppercase mb-3">
@@ -141,11 +134,11 @@ export default function Contact() {
 
         {/* 2-Column Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          
+
           {/* Left Column: Infos */}
           <div className="lg:col-span-5 flex flex-col gap-6">
             {contactInfos.map((info, index) => (
-              <div 
+              <div
                 key={index}
                 className="glass-card p-6 rounded-2xl border-brandBorder hover:border-brandPrimary/20 transition-smooth flex gap-5 items-start group"
               >
@@ -160,7 +153,7 @@ export default function Contact() {
                     {info.value}
                   </span>
                   {info.link !== '#' && (
-                    <a 
+                    <a
                       href={info.link}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -183,7 +176,7 @@ export default function Contact() {
                   Atendimento Digital Global
                 </span>
                 <span className="text-brandTextMuted text-[10px] max-w-xs leading-relaxed">
-                  Sediados em São Paulo - SP, mas conectando e entregando software de alto padrão para empresas em todo o mundo.
+                  Sediados em Jaú - SP, mas conectando e entregando software de alto padrão para empresas em todo o mundo.
                 </span>
               </div>
             </div>
@@ -192,17 +185,17 @@ export default function Contact() {
           {/* Right Column: Interactive Form */}
           <div className="lg:col-span-7 relative">
             <div className="glass-card p-8 md:p-10 rounded-3xl border-brandBorder shadow-2xl relative overflow-hidden min-h-[580px]">
-              
+
               {/* Form header glow */}
               <div className="absolute top-0 right-0 w-36 h-36 bg-brandPrimary/5 blur-3xl rounded-full" />
-              
+
               <AnimatePresence mode="wait">
                 {!submitSuccess ? (
-                  <motion.form 
+                  <motion.form
                     key="form"
                     initial={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
-                    onSubmit={handleSubmit} 
+                    onSubmit={handleSubmit}
                     className="flex flex-col gap-5"
                   >
                     <h3 className="text-xl font-bold text-brandText mb-1">
@@ -224,9 +217,8 @@ export default function Contact() {
                             value={formData.name}
                             onChange={handleInputChange}
                             placeholder="Ex: João Silva"
-                            className={`w-full py-3 pl-10 pr-4 rounded-xl glass-input text-sm text-brandText ${
-                              errors.name ? 'border-red-500/40 focus:border-red-500 focus:shadow-[0_0_15px_rgba(239,68,68,0.2)]' : ''
-                            }`}
+                            className={`w-full py-3 pl-10 pr-4 rounded-xl glass-input text-sm text-brandText ${errors.name ? 'border-red-500/40 focus:border-red-500 focus:shadow-[0_0_15px_rgba(239,68,68,0.2)]' : ''
+                              }`}
                           />
                           <User className="absolute left-3.5 top-3.5 w-4 h-4 text-brandTextMuted" />
                         </div>
@@ -272,9 +264,8 @@ export default function Contact() {
                             value={formData.email}
                             onChange={handleInputChange}
                             placeholder="Ex: joao@empresa.com"
-                            className={`w-full py-3 pl-10 pr-4 rounded-xl glass-input text-sm text-brandText ${
-                              errors.email ? 'border-red-500/40 focus:border-red-500 focus:shadow-[0_0_15px_rgba(239,68,68,0.2)]' : ''
-                            }`}
+                            className={`w-full py-3 pl-10 pr-4 rounded-xl glass-input text-sm text-brandText ${errors.email ? 'border-red-500/40 focus:border-red-500 focus:shadow-[0_0_15px_rgba(239,68,68,0.2)]' : ''
+                              }`}
                           />
                           <Mail className="absolute left-3.5 top-3.5 w-4 h-4 text-brandTextMuted" />
                         </div>
@@ -298,9 +289,8 @@ export default function Contact() {
                             value={formData.whatsapp}
                             onChange={handleInputChange}
                             placeholder="Ex: (11) 99999-9999"
-                            className={`w-full py-3 pl-10 pr-4 rounded-xl glass-input text-sm text-brandText ${
-                              errors.whatsapp ? 'border-red-500/40 focus:border-red-500 focus:shadow-[0_0_15px_rgba(239,68,68,0.2)]' : ''
-                            }`}
+                            className={`w-full py-3 pl-10 pr-4 rounded-xl glass-input text-sm text-brandText ${errors.whatsapp ? 'border-red-500/40 focus:border-red-500 focus:shadow-[0_0_15px_rgba(239,68,68,0.2)]' : ''
+                              }`}
                           />
                           <Phone className="absolute left-3.5 top-3.5 w-4 h-4 text-brandTextMuted" />
                         </div>
@@ -322,9 +312,8 @@ export default function Contact() {
                         name="service"
                         value={formData.service}
                         onChange={handleInputChange}
-                        className={`w-full py-3 px-4 rounded-xl glass-input text-sm text-brandText bg-brandCard cursor-pointer ${
-                          errors.service ? 'border-red-500/40 focus:border-red-500 focus:shadow-[0_0_15px_rgba(239,68,68,0.2)]' : ''
-                        }`}
+                        className={`w-full py-3 px-4 rounded-xl glass-input text-sm text-brandText bg-brandCard cursor-pointer ${errors.service ? 'border-red-500/40 focus:border-red-500 focus:shadow-[0_0_15px_rgba(239,68,68,0.2)]' : ''
+                          }`}
                       >
                         <option value="" disabled className="text-brandTextMuted">
                           Selecione o serviço...
@@ -354,9 +343,8 @@ export default function Contact() {
                         onChange={handleInputChange}
                         placeholder="Ex: Preciso de um site institucional moderno integrado ao meu CRM de leads, com área de blog e alta pontuação no Google."
                         rows="4"
-                        className={`w-full py-3 px-4 rounded-xl glass-input text-sm text-brandText ${
-                          errors.message ? 'border-red-500/40 focus:border-red-500 focus:shadow-[0_0_15px_rgba(239,68,68,0.2)]' : ''
-                        }`}
+                        className={`w-full py-3 px-4 rounded-xl glass-input text-sm text-brandText ${errors.message ? 'border-red-500/40 focus:border-red-500 focus:shadow-[0_0_15px_rgba(239,68,68,0.2)]' : ''
+                          }`}
                       />
                       {errors.message && (
                         <span className="text-xs font-medium text-red-400 flex items-center gap-1 mt-0.5">
@@ -384,7 +372,7 @@ export default function Contact() {
                     </button>
                   </motion.form>
                 ) : (
-                  <motion.div 
+                  <motion.div
                     key="success"
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -394,13 +382,13 @@ export default function Contact() {
                     <div className="w-20 h-20 rounded-full bg-brandPrimary/10 border border-brandPrimary/30 flex items-center justify-center text-brandPrimary shadow-[0_0_30px_rgba(0,240,255,0.2)] animate-pulse mb-2">
                       <CheckCircle2 className="w-10 h-10" />
                     </div>
-                    
+
                     <h3 className="text-2xl font-black text-brandText">
                       Proposta enviada com sucesso!
                     </h3>
-                    
+
                     <p className="text-brandTextMuted text-sm max-w-md leading-relaxed">
-                      Olá! Agradecemos seu contato. Recebemos seus dados técnicos. Nosso especialista de negócios e tecnologia analisará seu pedido e entrará em contato em até **2 horas úteis**.
+                      Olá! Agradecemos seu contato. Recebemos seus dados técnicos. Nosso especialista de negócios e tecnologia analisará seu pedido e entrará em contato em breve.
                     </p>
 
                     <div className="h-px bg-brandBorder/50 w-full max-w-sm my-4" />
